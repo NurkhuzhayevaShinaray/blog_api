@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogging Platform </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Blog Management System</h1>
+        </header>
+
+        <section class="form-container">
+            <h2 id="formTitle" style="text-align: center;">Write a New Post</h2>
+            <form id="blogForm">
+                <input type="hidden" id="blogId">
+
+                <div class="input-group">
+                    <label for="title">Blog Title</label>
+                    <input type="text" id="title" placeholder="Enter post title" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="author">Author Name</label>
+                    <input type="text" id="author" placeholder="Default: Anonymous">
+                </div>
+
+                <div class="input-group">
+                    <label for="body">Post Content</label>
+                    <textarea id="body" rows="6" placeholder="Write your blog content here..." required></textarea>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" id="submitBtn">Publish Post</button>
+                    <button type="button" id="cancelBtn" style="display:none;">Cancel Edit</button>
+                </div>
+            </form>
+        </section>
+
+        <hr>
+
+        <section class="list-container">
+            <h2 style="text-align: center;">Recent Blog Posts</h2>
+            <div id="blogList">
+                <p class="loading-text">Fetching posts from database...</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
